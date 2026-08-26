@@ -75,7 +75,6 @@ try:
         except (OSError, socket.error):
             print("\n[-] Erro: Não foi possível enviar a mensagem. O servidor caiu.")
             break
-
 except KeyboardInterrupt:
     print("\n[*] Você saiu do chat (Ctrl+C).")
 except ConnectionRefusedError:

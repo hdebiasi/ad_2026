@@ -48,7 +48,6 @@ try:
         client_socket.sendall((mensagem + "\n").encode('utf-8'))
 
     client_socket.close()
-
 except KeyboardInterrupt:
     print("\n[*] Chat encerrado pelo servidor...")
 finally:
