@@ -31,7 +31,7 @@ try:
     request = request_text.format(quote_plus(endereco), API_KEY, HOST)
     s_sock.sendall(request.encode('utf-8'))
 
-    # 2. VANTAGEM DO SEU CÓDIGO: Coleta eficiente acumulando bytes puros na memória
+    # 2. Coleta eficiente acumulando bytes puros na memória
     raw_reply = b''
     while True:
         more = s_sock.recv(4096)
@@ -50,12 +50,12 @@ try:
     if len(parts) == 2:
         headers, body = parts
 
-        # 3. VANTAGEM DO SEU CÓDIGO: Validação cirúrgica do status HTTP na primeira linha
+        # 3. Validação do status HTTP na primeira linha
         status_line = headers.split('\r\n')[0]
         if '200 OK' not in status_line:
             print(f"Erro HTTP do Servidor: {status_line}")
         else:
-            # 4. VANTAGEM DA MINHA VERSÃO: Máquina de estados para limpar Chunks se existirem
+            # 4. Máquina de estados para limpar Chunks se existirem
             # Verifica se o servidor usou codificação em pedaços analisando os cabeçalhos
             if 'Transfer-Encoding: chunked' in headers:
                 print("[Protocolo] Detectado Transfer-Encoding: chunked. Limpando metadados de rede...")
