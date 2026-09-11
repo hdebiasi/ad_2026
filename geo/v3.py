@@ -9,7 +9,7 @@ api_key = 'AIzaSyBsbsxRz3S-0jMX17RB6-CbtjNHgH4qCxk'
 endereco_codificado = quote_plus(endereco)
 
 # Constrói o caminho da requisição SEM o parâmetro 'sensor' (obsoleto)
-path = f'/maps/api/geocode/json?address={endereco_codificado}&key={api_key}'
+path = f'/maps/apis/geocode/json?address={endereco_codificado}&key={api_key}'
 
 try:
     # Estabelece a conexão segura

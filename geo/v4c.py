@@ -13,7 +13,7 @@ HOST = 'maps.googleapis.com'
 endereco = "Rua Paese, 198, Videira, SC, Brazil"
 
 request_text = """\
-GET /maps/api/geocode/json?address={}&key={} HTTP/1.1\r\n\
+GET /maps/apis/geocode/json?address={}&key={} HTTP/1.1\r\n\
 Host: {}\r\n\
 User-Agent: geo_v5_final_socket\r\n\
 Connection: close\r\n\

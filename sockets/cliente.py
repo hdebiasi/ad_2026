@@ -14,8 +14,8 @@ if len(sys.argv) > 2:
         PORT = int(sys.argv[2])  # Se fornecido, substitui a porta padrão
     except ValueError:
         print("Erro: A porta deve ser um número inteiro.")
-        print("Uso correto: python3 cliente.py <IP_DO_SERVIDOR> <PORTA>")
-        print("Exemplo:     python3 cliente.py 192.168.1.50 10000")
+        print("Uso correto: python3 cliente_simples-v2.py <IP_DO_SERVIDOR> <PORTA>")
+        print("Exemplo:     python3 cliente_simples-v2.py 192.168.1.50 10000")
         sys.exit(1)
 
 # 3. Criação do socket TCP

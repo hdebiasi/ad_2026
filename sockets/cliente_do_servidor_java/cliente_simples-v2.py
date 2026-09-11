@@ -15,8 +15,8 @@ if len(sys.argv) > 2:
         PORTA = int(sys.argv[2])  # Se fornecido, substitui a porta padrão
     except ValueError:
         print("Erro: A porta deve ser um número inteiro.")
-        print("Uso correto: python3 cliente-v2.py <IP_DO_SERVIDOR> <PORTA>")
-        print("Exemplo:     python3 cliente-v2.py 192.168.1.50 9000")
+        print("Uso correto: python3 cliente_simples-v2.py <IP_DO_SERVIDOR> <PORTA>")
+        print("Exemplo:     python3 cliente_simples-v2.py 192.168.1.50 9000")
         sys.exit(1)
 
 def receber_int(socket_cliente):
